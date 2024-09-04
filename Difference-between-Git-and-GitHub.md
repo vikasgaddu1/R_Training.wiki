@@ -7,4 +7,5 @@ In simple terms, Git is the tool that manages the code and its versions, while G
 ### Recommended YouTube Video
 
 https://youtu.be/wpISo9TNjfU?si=ZbYzvgiaGZEG0XzG
+
 https://youtu.be/Op_K-fBLxCg
