@@ -53,8 +53,3 @@ https://youtu.be/Op_K-fBLxCg
 - `git tag <tagname>`: Create a tag for the current commit.
 - `git push origin <tagname>`: Push a tag to the remote repository.
 
-# Usage Example
-# To initialize a repository, add a file, and commit changes:
-system("git init")
-system("git add myfile.txt")
-system("git commit -m 'Initial commit'")
